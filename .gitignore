@@ -10,6 +10,11 @@
 !.yarn/releases
 !.yarn/versions
 
+2026.02.27-Website.Development.Requirements.pdf
+
+gmc-need.md
+ts-output.txt
+
 # testing
 /coverage
 
